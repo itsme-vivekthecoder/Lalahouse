@@ -52,7 +52,7 @@ export default function Home() {
 
         <div className="h-80 sm:h-96 lg:h-[450px] bg-[#E6E0D6] rounded-2xl border border-[#E6E0D6] shadow-sm relative overflow-hidden">
           <Image
-            src="/images/maingate.jpg"
+            src="/images/maingate.jpeg"
             alt="Guest house room interior"
             fill
             className="object-cover"

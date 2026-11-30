@@ -31,11 +31,17 @@ export default function Footer() {
             For room availability, rates, and bookings, please reach out to us directly by phone or WhatsApp.
           </p>
           <p className="text-sm font-semibold text-white mb-1">Phone / WhatsApp:</p>
+          <p>
           <a href={`tel:+91${propertyConfig.phone}`} className="text-sm text-[#C48A45] hover:underline">
             +91 {propertyConfig.phone}
-            +91 {propertyConfig.alternatenumber}
-          </a>
-        </div>
+            </a>
+            </p>
+            <p>
+              <a href={`tel:+91${propertyConfig.alternatenumber}`} className="text-sm text-[#C48A45] hover:underline">
+                +91 {propertyConfig.alternatenumber}
+              </a>
+            </p>
+          </div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-xs text-[#F8F5EF]/60">

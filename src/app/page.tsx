@@ -140,10 +140,12 @@ export default function Home() {
           <p className="text-sm font-semibold text-[#C48A45] mb-1">Phone / WhatsApp:</p>
           <a href={`tel:+91${propertyConfig.phone}`} className="text-sm text-[#C48A45] hover:underline">
             +91 {propertyConfig.phone}
-          </a><br />
+          </a>
+          <p>
           <a href={`tel:+91${propertyConfig.alternatenumber}`} className="text-sm text-[#C48A45] hover:underline">
             +91 {propertyConfig.alternatenumber}
           </a>
+          </p>
         </div>
       </section>
     </div>

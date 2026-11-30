@@ -105,6 +105,44 @@ export default function Home() {
           </p>
           <p className="text-xs text-[#C48A45] font-semibold">Contact us for verified directions and travel guidance.</p>
         </div>
+
+        <div className="bg-white p-8 rounded-xl border border-[#E6E0D6] shadow-sm">
+          <h3 className="font-serif text-2xl font-bold text-[#23483D] mb-4">Near places to visit</h3>
+          <ul className="space-y-3 text-sm text-[#292B28]/80">
+            <li className="flex items-center gap-3">
+              <span className="w-2 h-2 rounded-full bg-[#C48A45]" />
+              Gori gopal aashram - 500m
+            </li>
+            <li className="flex items-center gap-3">
+              <span className="w-2 h-2 rounded-full bg-[#C48A45]" />
+              New RangJI Mandir - 100m
+            </li>
+            <li className="flex items-center gap-3">
+              <span className="w-2 h-2 rounded-full bg-[#C48A45]" />
+              Prem Mandir - 800m
+            </li>
+            <li className="flex items-center gap-3">
+              <span className="w-2 h-2 rounded-full bg-[#C48A45]" />
+              ISKCON Vrindavan - 1.5km
+            </li>
+            <li className="flex items-center gap-3">
+              <span className="w-2 h-2 rounded-full bg-[#C48A45]" />
+              Banke Bihari Temple - 2km
+            </li>
+          </ul>
+        </div>
+
+        <div className="bg-white p-8 rounded-xl border border-[#E6E0D6] shadow-sm">
+          <h3 className="font-serif text-2xl font-bold text-[#23483D] mb-4">Direct Enquiries</h3>
+          <p className="text-sm text-[#292B28]/80 mb-4">
+            For room availability, rates, and bookings, please reach out to us directly by phone or WhatsApp.
+          </p>
+          <p className="text-sm font-semibold text-[#C48A45] mb-1">Phone / WhatsApp:</p>
+          <a href={`tel:+91${propertyConfig.phone}`} className="text-sm text-[#C48A45] hover:underline">
+            +91 {propertyConfig.phone}
+            +91 {propertyConfig.alternatenumber}
+          </a>
+        </div>
       </section>
     </div>
   );

@@ -33,6 +33,7 @@ export default function Footer() {
           <p className="text-sm font-semibold text-white mb-1">Phone / WhatsApp:</p>
           <a href={`tel:+91${propertyConfig.phone}`} className="text-sm text-[#C48A45] hover:underline">
             +91 {propertyConfig.phone}
+            +91 {propertyConfig.alternatenumber}
           </a>
         </div>
       </div>

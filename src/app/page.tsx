@@ -43,6 +43,14 @@ export default function Home() {
               <span className="w-2 h-2 rounded-full bg-[#C48A45]" />
               AC & non-AC options
             </div>
+            <div className="flex items-centre gap -2">
+              <span className="w-2 h-2 rounded-full bg-[#C48A45]">
+              Parking Available
+            </div>
+            <div className="flex items-centre gap -2">
+              <span className="w-2 h-2 rounded-full bg-[#C48A45]">
+              Taxi serivce Available
+            </div>
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#C48A45]" />
               Attached bathrooms

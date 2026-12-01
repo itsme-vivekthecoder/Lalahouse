@@ -10,8 +10,8 @@ export default function FaqsPage() {
     { q: "Are attached bathrooms included?", a: "Yes, all rooms come with attached private bathrooms." },
     { q: "What are the check-in and check-out times?", a: "Standard check-in is 12:00 PM and check-out is 10:00 AM." },
     { q: "How do I book a room?", a: "You can contact us directly via phone or WhatsApp to check availability and confirm your booking details."},
-    { q: "does shriji seva sadan provide a taxi service?" a: "yes shriji seva sadan provide a taxi service"},
-    { q: "Does shriji seva sadan has a parking for vehical?" a: "yes shriji seva sadan provide a parking for all types of vehical(car,bus,motorbike e.t.c)"},
+    { q: "does shriji seva sadan provide a taxi service?", a: "yes shriji seva sadan provide a taxi service"},
+    { q: "Does shriji seva sadan has a parking for vehical?", a: "yes shriji seva sadan provide a parking for all types of vehical(car,bus,motorbike e.t.c)"},
   ];
 
   return (
